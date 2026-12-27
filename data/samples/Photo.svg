@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B3B2E"/>
+      <stop offset="100%" stop-color="#14B885"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="#F2F7F5"/>
+  <rect x="44" y="44" width="812" height="532" rx="28" fill="#FFFFFF" stroke="#D3E4DD" stroke-width="3"/>
+  <rect x="44" y="44" width="812" height="120" rx="28" fill="url(#bg)"/>
+  <text x="84" y="106" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">ScanPrint Sample Photo Print</text>
+  <text x="84" y="140" font-family="Arial, sans-serif" font-size="18" fill="#D9F4EA">High-contrast Color / A4 / Instant Auto-Delete</text>
+  <circle cx="210" cy="360" r="105" fill="#D9F4EA"/>
+  <circle cx="210" cy="336" r="42" fill="#0E7C5B"/>
+  <path d="M138 440 C152 390, 268 390, 282 440" fill="#0B3B2E"/>
+  <rect x="358" y="256" width="440" height="32" rx="8" fill="#0D241D"/>
+  <rect x="358" y="310" width="340" height="20" rx="6" fill="#536B63" opacity="0.5"/>
+  <rect x="358" y="348" width="390" height="20" rx="6" fill="#536B63" opacity="0.35"/>
+  <rect x="358" y="404" width="210" height="54" rx="14" fill="#0E7C5B"/>
+  <text x="394" y="438" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">READY TO PRINT</text>
+</svg>
